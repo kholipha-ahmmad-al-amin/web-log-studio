@@ -1,0 +1,7 @@
+{
+  "name": "web-log-studio",
+  "title": "Web Log Studio",
+  "kind": "web",
+  "index": 192,
+  "description": "A functional browser based web log studio project with interactive inputs and visible calculated results."
+}
